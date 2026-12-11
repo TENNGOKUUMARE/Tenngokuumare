@@ -1293,6 +1293,7 @@
   <footer>
     <p class="fr"><svg class="foot-spark" aria-hidden="true"><use href="#px-spark-sm"/></svg>TENGOKU UMARE<svg class="foot-spark" aria-hidden="true"><use href="#px-spark-sm"/></svg></p>
     <p>天国生まれ — DJ / Tokyo<br>X・Instagram：@Tenngokuumare</p>
+    <p class="visitor-counter" style="margin-top:14px;display:inline-block;background:rgba(255,255,255,.75);border:2px solid #a9c6f5;border-radius:999px;padding:8px 18px;color:#3a57a0;font-weight:700;">あなたは <span id="visitor-count" style="font-family:monospace;font-size:1.25em;letter-spacing:.12em;color:#ff6ad5;">---</span> 人目のお客様です</p>
   </footer>
 
 </div>
@@ -1369,5 +1370,6 @@
   });
 })();
 </script>
+<script>fetch('https://countapi.mileshilliard.com/api/v1/hit/tengokuumare-profile-visitors').then(function(r){return r.json()}).then(function(d){if(d&&d.value!=null)document.getElementById('visitor-count').textContent=Number(d.value).toLocaleString('ja-JP')}).catch(function(){});</script>
 </body>
 </html>
